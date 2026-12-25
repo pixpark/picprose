@@ -18,7 +18,7 @@
     "@next/third-parties": "15.5.23",
     "@uiw/react-color": "^2.10.4",
     "html-to-image": "^1.11.13",
-    "next": "15.5.23",
+    "next": "15.5.29",
     "next-intl": "4.13.6",
     "react": "19.2.8",
     "react-dom": "19.2.8",
